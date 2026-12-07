@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>美的设备样册</title>
+  <meta name="description" content="美的暖通设备产品样册在线查阅" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand-row">
+        <div>
+          <div class="brand-logo">
+            <span class="logo-mark">M</span>
+            <span id="brand-title">美的设备样册</span>
+          </div>
+          <div class="brand-sub" id="brand-sub"></div>
+        </div>
+        <a class="admin-link" href="admin.html">管理后台</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="toolbar">
+    <div class="search-box">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#98a2b0" stroke-width="2">
+        <circle cx="11" cy="11" r="7" /><line x1="21" y1="21" x2="16.5" y2="16.5" />
+      </svg>
+      <input id="search-input" type="search" placeholder="搜索样册名称、型号或分类" />
+    </div>
+    <div class="category-chips" id="category-chips"></div>
+  </div>
+
+  <main class="shelf-wrap">
+    <div class="result-count" id="result-count"></div>
+    <div class="book-grid" id="book-grid"></div>
+    <div class="empty-state" id="empty-state" style="display:none">
+      <div class="icon">📚</div>
+      <div>没有找到匹配的样册</div>
+    </div>
+  </main>
+
+  <footer class="site-footer" id="footer-text"></footer>
+
+  <script src="vendor/leancloud/av-min.js"></script>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/shelf.js"></script>
+</body>
+</html>

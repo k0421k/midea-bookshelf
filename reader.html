@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>PDF 阅读器</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="reader-header">
+    <button class="r-btn" id="btn-back">← 返回</button>
+    <div class="r-title" id="reader-title">加载中…</div>
+    <span class="page-indicator" id="page-indicator"></span>
+    <button class="r-btn" id="btn-open">新窗口打开</button>
+  </header>
+
+  <div class="reader-body" id="reader-body">
+    <div class="reader-loading" id="reader-loading">正在加载样册，请稍候…</div>
+  </div>
+
+  <script src="vendor/leancloud/av-min.js"></script>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/reader.js"></script>
+</body>
+</html>
